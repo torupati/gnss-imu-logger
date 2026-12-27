@@ -1,0 +1,20 @@
+# Long logs stay out of git (keep only short samples in data/)
+*.CSV
+!data/**/*.CSV
+*.bin
+*.ubx
+
+# KiCad backups / local state
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+
+# PlatformIO build output
+.pio/
